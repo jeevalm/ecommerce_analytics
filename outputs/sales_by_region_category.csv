@@ -1,0 +1,17 @@
+Region,Category,Sales
+East,Books,194826
+East,Clothing,179013
+East,Electronics,200889
+East,Home,188256
+North,Books,193971
+North,Clothing,181501
+North,Electronics,208961
+North,Home,205795
+South,Books,194679
+South,Clothing,190165
+South,Electronics,209078
+South,Home,203176
+West,Books,209259
+West,Clothing,200145
+West,Electronics,233180
+West,Home,203991
